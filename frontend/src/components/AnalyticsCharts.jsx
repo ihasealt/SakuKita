@@ -151,6 +151,4 @@ export default function AnalyticsCharts({ activeTheme, transactions }) {
   );
 }
 
-// Detailed 22 Nov 2026
-// Update 23 Nov 2026
-// Fixed 3 Des 2026
+// Fixed 4 Des 2026
